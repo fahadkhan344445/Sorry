@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meri Pyaari Shagaf 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(120deg, #ff758c, #ff7eb3);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .container {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 0 50px rgba(255, 182, 193, 0.8);
+        backdrop-filter: blur(15px);
+        max-width: 500px;
+        width: 90%;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+        font-size: 2.3rem;
+        color: white;
+        text-shadow: 0 0 10px rgba(255, 0, 90, 0.8);
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 1.2rem;
+        color: white;
+        margin-bottom: 20px;
+    }
+    input {
+        padding: 12px 15px;
+        border-radius: 50px;
+        border: 2px solid white;
+        outline: none;
+        width: 80%;
+        font-size: 1rem;
+        background: rgba(255,255,255,0.1);
+        color: white;
+        transition: 0.3s;
+    }
+    input::placeholder {
+        color: rgba(255,255,255,0.7);
+    }
+    input:focus {
+        border-color: #fff176;
+        background: rgba(255,255,255,0.2);
+    }
+    button {
+        margin-top: 15px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 50px;
+        background: linear-gradient(45deg, #ff4d79, #ff1a66);
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    }
+</style>
+</head>
+<body>
+
+<div class="container" id="page1">
+    <h1>Meri Pyaari Shagaf 💖</h1>
+    <p>Tere liye ek chhoti si duniya banayi hai, bas iske darwaze ka password daal de... 💌</p>
+    <input type="password" id="password1" placeholder="Enter password yaha...">
+    <br>
+    <button onclick="goInside()">Chalo Andar ❤️</button>
+</div>
+
+<div class="container" id="page2" style="display: none;">
+    <h1>Meri Jaan Shagaf 💖</h1>
+    <p style="line-height: 1.6;">
+        Shagaf, main na perfect nahi hoon... lekin tujhe pyaar karna, yeh meri zindagi ka  
+        sabse sahi faisla tha.  
+        Mujhse galti hui... aur mujhe pata hai ki ek 'sorry' sab kuch theek nahi karega,  
+        lekin yeh dil se bol raha hoon — sorry meri jaan ❤️  
+        Tere bina lagta hai jaise saari duniya rangin hoke bhi feeki ho.  
+        Bas ek baar muskaan de de... main apni har saans se tujhe khush rakhunga. 💕
+    </p>
+    <input type="password" id="password2" placeholder="Password fir se daal yaha...">
+    <br>
+    <button onclick="goBack()">Wapas Chalo 💞</button>
+</div>
+
+<script>
+function goInside() {
+    let pass = document.getElementById("password1").value.trim().toLowerCase();
+    if (pass === "i love you fahad") {
+        document.getElementById("page1").style.display = "none";
+        document.getElementById("page2").style.display = "block";
+    } else {
+        alert("Galat password daal diya jaan 💔");
+    }
+}
+
+function goBack() {
+    let pass = document.getElementById("password2").value.trim().toLowerCase();
+    if (pass === "i love you fahad") {
+        document.getElementById("page2").style.display = "none";
+        document.getElementById("page1").style.display = "block";
+    } else {
+        alert("Galat password daal diya jaan 💔");
+    }
+}
+</script>
+
+</body>
+</html>
